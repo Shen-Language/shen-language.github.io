@@ -117,6 +117,13 @@
     "certified" true
   })
   ({
+    "name"      "shen-wasm (WasmGC)"
+    "platform"  "WebAssembly"
+    "github"    "pyrex41/shen-wasm"
+    "kernel"    "43.7"
+    "certified" true
+  })
+  ({
     "platform"  "Truffle"
     "github"    "ragnard/shen-truffle"
     "kernel"    "20.1"
