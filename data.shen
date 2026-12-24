@@ -36,8 +36,8 @@
   })
   ({
     "platform"  "Emacs Lisp"
-    "github"    "deech/shen-elisp"
-    "kernel"    "21.0"
+    "github"    "pierre-rouleau/shen-elisp"
+    "kernel"    "43.9"
     "certified" true
   })
   ({
