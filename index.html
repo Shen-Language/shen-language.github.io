@@ -21,7 +21,7 @@
   <body>
     <main>
       <section>
-        <img id="logo" src="https://cdn.rawgit.com/Shen-Language/shen-sources/master/assets/shen_noname.svg">
+        <img id="logo" src="shen_noname.svg">
         <header id="logo-text">Shen</header>
       </section>
       <section>
@@ -58,7 +58,7 @@
         <pre><code>(<span class="keyword">define</span> y-combinator
   <span class="variable">F</span> -> ((/. <span class="variable">X</span> (<span class="variable">X</span> <span class="variable">X</span>))
         (/. <span class="variable">X</span> (<span class="variable">F</span> (/. <span class="variable">Y</span> ((<span class="variable">X</span> <span class="variable">X</span>) <span class="variable">Y</span>))))))</code></pre>
-        <header class="small">Lazy Evalution</header>
+        <header class="small">Lazy Evaluation</header>
         <pre><code>(<span class="keyword">let</span> <span class="variable">F</span> (freeze (output <span class="literal">"Hello!"</span>))
   (thaw <span class="variable">F</span>))
 
